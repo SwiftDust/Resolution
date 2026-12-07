@@ -2,7 +2,7 @@
 
 This is a fireworks PCB. I made this because starting 2026, fireworks are forbidden on New Years Eve in The Netherlands. Fireworks are always a huge tradition for my family and for our people in general, and I made a little 'fake' firework simulation to make up for it.
 
-![](./Attachments/3d.png)
+<img width="3000" height="4000" alt="PXL_20261206_202820817" src="https://github.com/user-attachments/assets/b4724cc9-de9f-4715-bb73-146d7d5ee7c7" />
 
 ## Simulation
 
